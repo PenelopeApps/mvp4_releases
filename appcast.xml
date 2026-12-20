@@ -7,6 +7,24 @@
     <language>en</language>
     <!-- newest first -->
     <item>
+      <title>26.12.5</title>
+      <pubDate>Sun, 20 Dec 2026 00:18:56 GMT</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>26.12.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[MVP4 26.12.5 moves Launch at login to the top of Setup.
+
+## What's new
+
+- **Launch at login** is now the first item in Setup, under General. It was at the bottom of the page before.
+
+## Upgrading
+
+From 26.12.3 or later, choose MVP4 › Check for Updates…. Earlier versions can't update themselves: install this one from the DMG once.]]></description>
+      <enclosure url="https://github.com/PenelopeApps/mvp4_releases/releases/download/v26.12.5/MVP4-26.12.5.dmg"
+                 type="application/octet-stream" sparkle:edSignature="/msRkoQZR+dvbCFt3sav4uhDHDpbcr4fbzEBEDpWlNJH2aJi+ju7v8L3lQqc2+fCIyGqKODBOemZn73JYLrWCA==" length="4099403"/>
+    </item>
+    <item>
       <title>26.12.4</title>
       <pubDate>Sun, 20 Dec 2026 00:06:07 GMT</pubDate>
       <sparkle:version>7</sparkle:version>
