@@ -7,6 +7,27 @@
     <language>en</language>
     <!-- newest first -->
     <item>
+      <title>26.12.4</title>
+      <pubDate>Sun, 20 Dec 2026 00:06:07 GMT</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>26.12.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[MVP4 26.12.4 adds in-app updates and shows the app's menus while its window is open.
+
+## What's new
+
+- **Check for Updates.** Choose MVP4 › Check for Updates…, or use the button in the menu bar popover. MVP4 only checks when asked, so an update prompt never appears during a service.
+- **Menus while the window is open.** With the MVP4 window open, the app shows its menu bar and a Dock icon. Closing the window returns it to the menu bar icon alone.
+- **Setup…** in the MVP4 menu (⌘,) opens the Setup tab.
+- Installing an update no longer asks "Are you sure you want to quit?" (26.12.3 did).
+
+## Upgrading
+
+Versions before 26.12.3 can't update themselves. Install this one from the DMG once; later versions arrive through Check for Updates.]]></description>
+      <enclosure url="https://github.com/PenelopeApps/mvp4_releases/releases/download/v26.12.4/MVP4-26.12.4.dmg"
+                 type="application/octet-stream" sparkle:edSignature="VFeHY7XsBpGS18liN2CdGfoZ+AauBZeMrh6PKxoXq3RtXWiBKY1JY8cn64h0blWOoj8ZFlG5/UQ9fyGuUmiHBg==" length="4099518"/>
+    </item>
+    <item>
       <title>26.12.3</title>
       <pubDate>Sun, 20 Dec 2026 00:02:30 GMT</pubDate>
       <sparkle:version>6</sparkle:version>
