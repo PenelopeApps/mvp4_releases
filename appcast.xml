@@ -7,6 +7,22 @@
     <language>en</language>
     <!-- newest first -->
     <item>
+      <title>26.12.6</title>
+      <pubDate>Mon, 21 Dec 2026 04:35:49 GMT</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>26.12.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[**New: MVP4 Remote.** A companion app for a second Mac, in the same download. It shows MVP4's Live tab, can mute ProPresenter and PVP, and can edit and test songs. It never triggers anything itself: everything it does is carried out by MVP4.
+
+- Turn on **Allow MVP4 Remote to connect** in MVP4's Setup. It is off by default.
+- Pair each remote once with the pairing code shown in Setup. A paired remote follows that Mac only.
+- Mutes set from a remote are logged in MVP4 with the remote's name.
+
+MVP4 and MVP4 Remote must be on the same version. Update both together.]]></description>
+      <enclosure url="https://github.com/PenelopeApps/mvp4_releases/releases/download/v26.12.6/MVP4-26.12.6.dmg"
+                 type="application/octet-stream" sparkle:edSignature="f303oZYip1MfP1Gd2beXL5AhRY5dgKl0qp7M4KR1Bo2WtAi39kj3i/N9SIPG0obdilnxX7k41C7ILZZr/uNkBw==" length="7901029"/>
+    </item>
+    <item>
       <title>26.12.5</title>
       <pubDate>Sun, 20 Dec 2026 00:18:56 GMT</pubDate>
       <sparkle:version>8</sparkle:version>
